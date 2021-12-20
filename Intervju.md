@@ -1,6 +1,6 @@
 #  Pitanja za temu: "Aplikacija za upravljanje nastavnim materijalima"
 
-1.Na kojem jeziku treba biti aplikacija? 
+1.Na kojem jeziku treba biti aplikacija?  \\
 2.Ko su korisnici aplikacije za upravljanje nastavnim materijalima?
 3.Ko je sve u mogućnosti mijenjati sadržaj nastavnih materijala i dodavati iste?
 4.Koje su karakteristike koje nastavni materijal sadrži i na koji način su razvrstani?
