@@ -10,7 +10,7 @@
 8.Da li aplikacija ima neki poseban naziv?  \
 9.Šta glavni meni treba da sadrži?  \
 10.Da li je dovoljno da se nakon registracije login obavlja samo pomoću Username i Password?  \
-*11.Koje sve funkcionalnosti aplikacija treba da omoguči, za koje korisnike pojedinačno? Opišite svaku od njih kako želite da funkcioniše.  \
+*11.Koje sve funkcionalnosti aplikacija treba da omogući, za koje korisnike pojedinačno? Opišite svaku od njih kako želite da funkcioniše.  \
 12.Da li postoji nešto što biste željeli naglasiti dodatno?  
 
 
