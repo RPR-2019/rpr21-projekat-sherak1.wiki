@@ -1,4 +1,4 @@
- Pitanja za temu: "Aplikacija za upravljanje nastavnim materijalima"
+#  Pitanja za temu: "Aplikacija za upravljanje nastavnim materijalima"
 
 1.Na kojem jeziku treba biti aplikacija? 
 2.Ko su korisnici aplikacije za upravljanje nastavnim materijalima?
